@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AYMAN DNS - Private DNS Management</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#071326;color:white}
+header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;background:#0b1c35}
+.logo{font-size:25px;font-weight:bold;color:#39b9ff}
+nav a{color:white;text-decoration:none;margin-left:17px;font-size:14px}
+.hero{text-align:center;padding:85px 20px 75px;background:linear-gradient(140deg,#102d54,#071326)}
+.tag{color:#38c5ff;font-size:13px}
+h1{font-size:43px;margin:20px 0}
+h1 span{color:#39b9ff}
+.hero p{color:#b9c8dc;line-height:1.8;max-width:600px;margin:20px auto}
+.btn{display:inline-block;background:#168eea;color:white;padding:14px 25px;border-radius:8px;text-decoration:none;margin:8px}
+.btn2{border:1px solid #168eea;color:white;padding:14px 25px;border-radius:8px;text-decoration:none}
+section{padding:55px 7%;text-align:center}
+h2{font-size:30px}
+.sub{color:#9eb0c8}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:30px}
+.card{background:#10233f;border:1px solid #23476c;padding:28px 18px;border-radius:13px}
+.card h3{color:#40baff}
+.card p{color:#afc1d7;line-height:1.7;font-size:14px}
+footer{padding:28px;text-align:center;background:#0b1c35;color:#9eb0c8}
+@media(max-width:600px){h1{font-size:34px}nav a{margin-left:8px;font-size:12px}}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">AYMAN DNS</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#plans">Plans</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="hero" id="home">
+<div class="tag">NEXT GENERATION PRIVATE DNS</div>
+<h1>Your DNS. <span>Your Network.</span></h1>
+<p>Secure, fast and reliable Private DNS management. Manage your DNS services with the AYMAN DNS platform.</p>
+<a class="btn" href="#plans">Explore Plans</a>
+<a class="btn2" href="#contact">Contact Us</a>
+</div>
+
+<section id="services">
+<h2>Our Services</h2>
+<p class="sub">Powerful DNS management solutions</p>
+<div class="cards">
+<div class="card"><h3>Private DNS</h3><p>Secure and reliable private DNS service management.</p></div>
+<div class="card"><h3>DNS Protection</h3><p>Manage DNS security and network configurations.</p></div>
+<div class="card"><h3>Reseller System</h3><p>Manage customers, orders and reseller services.</p></div>
+<div class="card"><h3>Smart Automation</h3><p>Automated DNS provisioning and management.</p></div>
+</div>
+</section>
+
+<section id="plans">
+<h2>Our DNS Plans</h2>
+<p class="sub">Choose a plan that fits your needs.</p>
+<div class="cards">
+<div class="card"><h3>Basic</h3><p>Private DNS service<br>Basic management<br>Customer support</p></div>
+<div class="card"><h3>Premium</h3><p>Advanced DNS management<br>Priority support<br>Reseller options</p></div>
+<div class="card"><h3>Business</h3><p>Business DNS solutions<br>Advanced controls<br>Dedicated support</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Get Started With AYMAN DNS</h2>
+<p class="sub">Your trusted DNS management platform.</p>
+<a class="btn" href="mailto:support@aymanbd.xyz">Contact Support</a>
+</section>
+
+<footer>
+<p>© 2026 AYMAN DNS. All Rights Reserved.</p>
+<p>Powered by Cloudflare</p>
+</footer>
+</body>
+</html>
